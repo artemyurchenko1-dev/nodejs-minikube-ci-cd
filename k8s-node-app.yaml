@@ -8,7 +8,7 @@ metadata:
     app: nodejs-app
 spec:
   replicas: 1
-  selector: 1
+  selector:
     matchLabels:
       app: nodejs-app
   template:
